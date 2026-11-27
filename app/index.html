@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Envelope House — The Novak Family Budget</title>
+<meta name="description" content="Envelope House: the Novak family's household budget. Every dollar has an envelope, every envelope has a job. November 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">✉</span>
+      <span class="brand-text"><strong>Envelope House</strong><small>The Novak family · November 2026</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/envelopes" data-route="envelopes">Envelopes</a>
+      <a href="#/transactions" data-route="transactions">Ledger</a>
+      <a href="#/bills" data-route="bills">Bills &amp; subs</a>
+      <a href="#/goals" data-route="goals">Goals &amp; race</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/calculators" data-route="calculators">Calculators</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="foot wrap">
+  <p><strong>Envelope House</strong> — every dollar has an envelope, every envelope has a job.
+  All figures belong to the fictional Novak household and live only in this browser (localStorage).
+  No account, no network requests, nothing leaves this page.</p>
+  <p class="foot-links">
+    <a href="#/">Dashboard</a> · <a href="#/envelopes">Envelopes</a> · <a href="#/transactions">Ledger</a> ·
+    <a href="#/bills">Bills &amp; subs</a> · <a href="#/goals">Goals &amp; race</a> ·
+    <a href="#/reports">Reports</a> · <a href="#/calculators">Calculators</a> ·
+    <button type="button" id="reset-demo" class="linkbtn">Reset demo data</button>
+  </p>
+</footer>
+<div id="selftest" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
